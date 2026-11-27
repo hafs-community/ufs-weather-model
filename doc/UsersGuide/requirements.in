@@ -1,4 +1,7 @@
-sphinx==7.4.7
-sphinx_rtd_theme
-sphinxcontrib-bibtex
-requests==2.32.2
+sphinx>=8.0.0
+sphinx_rtd_theme>=3.0.0
+sphinxcontrib-bibtex>=2.6.4
+requests>=2.32.2
+setuptools>=83.0.0
+urllib3>=2.8.0
+certifi>=2026.10.19
